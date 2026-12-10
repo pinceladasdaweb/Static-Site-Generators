@@ -273,6 +273,7 @@ Table of Contents
 * [PRSS](https://github.com/hodgef/PRSS)
 * [Punch](https://github.com/laktek/punch)
 * [Pure Liquid](https://pure-liquid-dev.netlify.app)
+* [PzzaDocs](https://github.com/pzzaworks/pzza-docs)
 * [Qabex](https://github.com/shanewholloway/node-qssg)
 * [Quick Start Guide Template](https://github.com/tjvantoll/quick-start-template)
 * [Quill](https://npmjs.org/package/quill)
